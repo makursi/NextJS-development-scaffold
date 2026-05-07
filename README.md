@@ -1,5 +1,13 @@
 
+
+# Nextjs v15 + React 19 + Zustand + Tanstack query + ShandcnUI + Tailwindcss  project starter
+
 ## Getting Started
+install dependencies:
+
+```bash
+pnpm install
+```
 
 run the development server:
 
